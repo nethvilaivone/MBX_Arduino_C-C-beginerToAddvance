@@ -1,0 +1,20 @@
+//  using HIGH / LOW
+
+
+uint8_t led1 = 6;
+
+
+void setup() {
+  pinMode(led[i], OUTPUT);
+}
+
+
+void loop() {
+
+  digitalWrite(led[i], HIGH);
+  delay(1000);
+
+  digitalWrite(led[i], LOW);
+  delay(1000);
+}
+

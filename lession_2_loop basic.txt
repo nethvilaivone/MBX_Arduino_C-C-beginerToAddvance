@@ -1,0 +1,61 @@
+// LED On with sequence
+//  question: make eld turn on from the frist one to the end and back restart again By(using digitalWrite(), delay())
+// make it stop any eld and break 
+
+int ledR1 = 2;
+int ledR2 = 9;
+int ledR3 = 10;
+int ledR4 = 11;
+
+int ledL1 = 6;
+int ledL2 = 5;
+int ledL3 = 4;
+int ledL4 = 3;
+
+
+
+void setup() {
+  pinMode(ledR1, OUTPUT);
+  pinMode(ledR2, OUTPUT);
+  pinMode(ledR3, OUTPUT);
+  pinMode(ledR4, OUTPUT);
+
+  pinMode(ledL1, OUTPUT);
+  pinMode(ledL2, OUTPUT);
+  pinMode(ledL3, OUTPUT);
+  pinMode(ledL4, OUTPUT);
+}
+
+
+void loop() {
+  // LEDL Turn on
+  digitalWrite(ledL1, HIGH);
+  delay(1000);
+  digitalWrite(ledL1, LOW);
+  delay(1000);
+
+  digitalWrite(ledL2, HIGH);
+  delay(1000);
+
+  digitalWrite(ledL2, LOW);
+  delay(1000);
+
+  digitalWrite(ledL3, HIGH);
+  delay(1000);
+
+  digitalWrite(ledL3, LOW);
+  delay(1000);
+
+  digitalWrite(ledL4, HIGH);
+  delay(1000);
+
+  digitalWrite(ledL4, LOW);
+  delay(1000);
+
+
+  while (1) {
+    digitalWrite(ledL4, HIGH);
+    delay(1000);
+    continue;
+  }
+}
